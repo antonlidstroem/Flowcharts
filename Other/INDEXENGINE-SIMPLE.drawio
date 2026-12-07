@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" pages="2">
   <diagram name="Sida-1" id="SUjjU2ihLJQduJPwTGjj">
     <mxGraphModel dx="2876" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -16,8 +16,10 @@
         <mxCell id="gXHLKtP0Je0twxGQOBko-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=5;" value="&lt;h3&gt;Chunkning&lt;/h3&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="440" y="290" as="geometry" />
         </mxCell>
-        <mxCell id="gXHLKtP0Je0twxGQOBko-15" edge="1" parent="1" source="gXHLKtP0Je0twxGQOBko-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=5;" target="gXHLKtP0Je0twxGQOBko-14" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="gXHLKtP0Je0twxGQOBko-15" edge="1" parent="1" source="gXHLKtP0Je0twxGQOBko-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1040.0000000000005" y="320" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="gXHLKtP0Je0twxGQOBko-6" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=5;" value="&lt;h3&gt;Embeddings&lt;/h3&gt;&lt;h3&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px; font-weight: normal;&quot;&gt;(Foundry)&lt;/span&gt;&lt;/h3&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="840" y="290" as="geometry" />
@@ -34,8 +36,27 @@
         <mxCell id="gXHLKtP0Je0twxGQOBko-11" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=5;" value="&lt;h3&gt;Service Bus&lt;/h3&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="240" y="290" as="geometry" />
         </mxCell>
-        <mxCell id="gXHLKtP0Je0twxGQOBko-14" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=5;" value="&lt;h3&gt;Index&lt;br&gt;AI Search&lt;/h3&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="1040" y="290" as="geometry" />
+        <mxCell id="khG9raKQqlw2QjlcDDx3-1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;strokeWidth=5;" value="&lt;h3&gt;INDEX&lt;/h3&gt;&lt;div&gt;(AI Search)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="1040" y="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="UL6V78K2KE5uOGsaYbQv" name="Sida-2">
+    <mxGraphModel dx="1414" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8-Mf6DHoYo9fdvr4FoU0-3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8-Mf6DHoYo9fdvr4FoU0-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="360" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8-Mf6DHoYo9fdvr4FoU0-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=5;" value="&lt;h3&gt;Retrieval&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="8-Mf6DHoYo9fdvr4FoU0-4" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;strokeWidth=5;" value="&lt;h3&gt;INDEX&lt;/h3&gt;&lt;div&gt;(AI Search)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="320" y="360" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
